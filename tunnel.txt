@@ -1,1 +1,1 @@
-unavailable
+https://publish-func-test.trycloudflare.com
